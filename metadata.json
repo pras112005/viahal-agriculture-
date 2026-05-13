@@ -1,0 +1,10 @@
+{
+  "name": "Krishi Bharat",
+  "description": "Krishi Bharat: A comprehensive guide to the golden soul of Indian agriculture, covering heritage, crops, and modern technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

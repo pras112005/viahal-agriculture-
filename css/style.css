@@ -1,0 +1,137 @@
+
+/* Basic Beginner Styles for Indian Agriculture Web */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f9f4; /* Light green background */
+    color: #333;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #2d5a27; /* Dark green */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #3e7d37;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Added to allow many links to wrap */
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px 15px; /* Adjusted margin for wrapping */
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #ffd700; /* Yellow on hover */
+}
+
+/* Main Content Area */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #2d5a27;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #2d5a27;
+}
+
+.tagline {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    color: #ffd700;
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background-color: #e8f5e9;
+    border-bottom: 5px solid #2d5a27;
+}
+
+.hero img {
+    width: 600px;
+    height: 350px;
+    border: 5px solid #8d6e63;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* Crop Cards Container */
+.crop-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.crop-card {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    background-color: #fffde7;
+}
+
+.crop-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.crop-card h3 {
+    margin: 10px 0;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #777;
+}
+
+button {
+    background-color: #2d5a27;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3e7d37;
+}
+
+/* Simple Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2d5a27;
+    color: white;
+    margin-top: 40px;
+}
